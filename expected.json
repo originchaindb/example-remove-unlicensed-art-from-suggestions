@@ -1,0 +1,29 @@
+[
+  [
+    {
+      "id": "A",
+      "icon": "Sun",
+      "usable": 0
+    },
+    {
+      "id": "B",
+      "icon": "Cloud",
+      "usable": 1
+    },
+    {
+      "id": "C",
+      "icon": "Rain",
+      "usable": 1
+    }
+  ],
+  [
+    {
+      "id": "B",
+      "icon": "Cloud"
+    },
+    {
+      "id": "C",
+      "icon": "Rain"
+    }
+  ]
+]
