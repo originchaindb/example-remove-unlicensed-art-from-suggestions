@@ -1,6 +1,6 @@
 # Remove unlicensed art from suggestions
 
-**Stock illustration** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3509) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#remove-unlicensed-art-from-suggestions)
+**Stock illustration** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3509)
 
 **Can the team use its nearest match?** A designer searches a picture collection for weather art. The most similar illustration may be outside the team's approved set, so the app needs a separate check.
 
